@@ -1,0 +1,24 @@
+# Abderraouf Yacine Toumi
+
+> AI Visibility Engineer & GEO-SEO Specialist | Google Gemini Educator | Founder @Findiacs
+
+Based in Bordj Menaïel, Algeria. Focused on Generative Engine Optimization (GEO), technical SEO, AI agent orchestration, Model Context Protocol (MCP) servers, and workflow automation systems.
+
+## Core Pages
+- [Portfolio Home](https://abderraouf-yt.github.io/portfolio/)
+- [Resume (Web)](https://abderraouf-yt.github.io/portfolio/resume.html)
+- [Resume (ATS)](https://abderraouf-yt.github.io/portfolio/resume_ats.html)
+- [Resume (Visual)](https://abderraouf-yt.github.io/portfolio/resume_visual.html)
+
+## Featured Open-Source Projects
+- [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills): Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor.
+- [claude-aiseo-geo](https://github.com/Abderraouf-yt/claude-aiseo-geo): Universal SEO & GEO/AEO skill suite (25 sub-skills + 18 sub-agents).
+- [got-mcp](https://github.com/Abderraouf-yt/got-mcp): Graph of Thoughts MCP server for bounded, auditable agent reasoning.
+- [algeria-states-wilayas](https://github.com/Abderraouf-yt/algeria-states-wilayas): Algeria's 69 wilayas, 538 dairas, and 1,541 communes with Arabic/French search.
+- [claude-blog](https://github.com/Abderraouf-yt/claude-blog): Dual-optimized blog delivery contract for Google rankings and AI citations.
+
+## Official Profiles
+- GitHub: https://github.com/Abderraouf-yt
+- LinkedIn: https://www.linkedin.com/in/abderraouf-yt
+- X / Twitter: https://x.com/Abderraouf_yt
+- Contact: mailto:contact@abderraouf-yt.info
