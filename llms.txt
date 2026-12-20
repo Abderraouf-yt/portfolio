@@ -9,6 +9,7 @@ Based in Bordj Menaïel, Algeria. Focused on Generative Engine Optimization (GEO
 - [Resume (Web)](https://abderraouf-yt.github.io/portfolio/resume.html)
 - [Resume (ATS)](https://abderraouf-yt.github.io/portfolio/resume_ats.html)
 - [Resume (Visual)](https://abderraouf-yt.github.io/portfolio/resume_visual.html)
+- [CV (Français)](https://abderraouf-yt.github.io/portfolio/resume_fr.html)
 
 ## Featured Open-Source Projects
 - [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills): Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor.
