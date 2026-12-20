@@ -1,6 +1,6 @@
 # Abderraouf Yacine Toumi - Professional Portfolio
 
-> Data-Driven Marketing & IT Solutions Specialist
+> AI Visibility Engineer & GEO-SEO Specialist
 
 [![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-blue)](https://abderraouf-yt.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5)](https://www.linkedin.com/in/abderraouf-yt)
@@ -17,9 +17,9 @@ A conversion-optimized portfolio website showcasing expertise in:
 
 ## 🚀 Features
 
-- **Conversion-Optimized Design** - Following 2025 best practices
-- **Glassmorphism UI** - Modern, premium aesthetic
-- **Animated Components** - Smooth, engaging interactions
+- **Editorial "Teal Ledger" design** - dark, typographic, restrained motion
+- **Self-contained** - one CSS file, self-hosted fonts, inline SVG icon sprite (no CDN)
+- **Scroll reveal** - intersection-observer fade (disabled under prefers-reduced-motion)
 - **Verified Credentials** - Direct links to certifications
 - **Current Projects** - Showcasing entrepreneurial ventures
 - **Experience Timeline** - Professional journey visualization
@@ -31,9 +31,11 @@ A conversion-optimized portfolio website showcasing expertise in:
 ```
 portfolio/
 ├── index.html              # Main portfolio page
-├── resume.html             # Downloadable resume/CV
-├── Abderraouf_Portfolio_v2.txt  # Source file (for editing)
+├── resume.html             # Resume (Teal Ledger, printable)
+├── resume_ats.html         # ATS-friendly resume
+├── resume_visual.html      # Visual resume
 ├── assets/
+│   ├── v3/                 # v3 runtime assets (CSS, fonts, art, logos)
 │   └── images/
 │       ├── brands/         # Brand logos (HubSpot, Pinterest, etc.)
 │       ├── certifications/ # Certificate images and PDFs
@@ -48,43 +50,38 @@ portfolio/
 ## 🛠️ Tech Stack
 
 - **HTML5** - Semantic markup
-- **Tailwind CSS** - Utility-first styling (CDN)
-- **Vanilla JavaScript** - No framework dependencies
-- **Lucide Icons** - SVG icon library
-- **Google Fonts** - Inter font family
+- **CSS** - one stylesheet, `assets/v3/v3.css` (no framework, no CDN)
+- **Vanilla JavaScript** - tiny IntersectionObserver reveal script only
+- **Inline SVG icons** - 24-symbol sprite at the top of `<body>`
+- **Self-hosted fonts** - Newsreader, Inter, JetBrains Mono (woff2)
 
 ## 🎨 Design System
 
 ### Colors
-- Background: `#050810` (Premium dark)
-- Primary Blue: `#3b82f6`
-- Primary Purple: `#a855f7`
-- Glass Cards: `rgba(17, 24, 39, 0.6)` with backdrop blur
+- Background: `#0b1114` (ink)
+- Accent: `#01696f` (teal) · `#1fa6a0` (teal soft)
+- Text: `#e6efe9` · muted `#9fb3ad` · rule `#1f2a2b`
 
 ### Typography
-- Font: Inter (400-900 weights)
-- Hero: 5xl-7xl
-- Headings: 4xl
-- Body: lg-xl
+- Display: Newsreader 400 (never bold; emphasis italic)
+- Body: Inter (variable)
+- Labels: JetBrains Mono, uppercase wide tracking
 
 ### Key Components
-- Glassmorphism cards
-- Animated input fields
-- Text cycling loader
-- Day/night theme switch
-- Status badges with pulse animation
-- Floating certification badges
+- Section rails ("01 / Work" …) with inline icons
+- Hairline-ruled project rows (problem / solution / impact)
+- Credential grid with verify links
+- Proof strip of certification logos
 
 ## 📝 How to Edit
 
 ### Update Content
-1. Edit `Abderraouf_Portfolio_v2.txt` (source file)
-2. Copy changes to `index.html`
-3. Test in browser
+1. Edit `index.html` directly (it is the source)
+2. Assets live in `assets/v3/`
+3. Test in a browser / GitHub Pages
 
 ### Add Your Photos
-1. Add profile photo to `assets/images/profile/`
-2. Update image path in `index.html` (search for "placehold.co")
+1. Replace `assets/v3/portrait.jpg` (720x720) — referenced by `index.html`
 
 ### Update Certifications
 - Certificate images: `assets/images/certifications/`
@@ -110,14 +107,8 @@ portfolio/
 
 ## ✅ Pre-Deployment Checklist
 
-- [ ] Add professional headshot
-- [ ] Replace video placeholder
-- [ ] Set up contact form (Formspree/Netlify Forms)
-- [ ] Test on mobile devices
 - [ ] Verify all certification links work
-- [ ] Update GitHub username in footer
-- [ ] Add favicon
-- [ ] Test in multiple browsers
+- [ ] Test on mobile devices
 - [ ] Run Lighthouse audit (target: 90+)
 
 ## 📊 Performance Targets
@@ -129,20 +120,20 @@ portfolio/
 
 ## 🔗 Live Links
 
-- **Portfolio**: [Add your deployed URL]
-- **Resume**: [Add resume URL]
+- **Portfolio**: https://abderraouf-yt.github.io/portfolio/
+- **Resume**: https://abderraouf-yt.github.io/portfolio/resume.html
 - **LinkedIn**: https://www.linkedin.com/in/abderraouf-yt
 - **GitHub**: https://github.com/Abderraouf-yt
 - **Credly**: https://www.credly.com/users/abderraouf-yacine-toumi.f0d575d3
 
 ## 📧 Contact
 
-- **Email**: Contact@findiacs.work.gd
+- **Email**: contact@findiacs.work.gd
 - **LinkedIn**: [Abderraouf Yacine Toumi](https://www.linkedin.com/in/abderraouf-yt)
 
 ## 📄 License
 
-© 2025 Abderraouf Yacine Toumi. All rights reserved.
+© 2026 Abderraouf Yacine Toumi. All rights reserved.
 
 ---
 
