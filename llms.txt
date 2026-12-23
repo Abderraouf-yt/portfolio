@@ -11,6 +11,10 @@ Based in Bordj Menaïel, Algeria. Focused on Generative Engine Optimization (GEO
 - [Resume (Visual)](https://abderraouf-yt.github.io/portfolio/resume_visual.html)
 - [CV (Français)](https://abderraouf-yt.github.io/portfolio/resume_fr.html)
 
+## Guides
+- [Comment apparaître dans ChatGPT et les réponses IA en Algérie ?](https://abderraouf-yt.github.io/portfolio/guides/apparaitre-dans-les-ia/)
+- [Combien coûte une optimisation de visibilité IA ?](https://abderraouf-yt.github.io/portfolio/guides/prix-visibilite-ia/)
+
 ## Featured Open-Source Projects
 - [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills): Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor.
 - [claude-aiseo-geo](https://github.com/Abderraouf-yt/claude-aiseo-geo): Universal SEO & GEO/AEO skill suite (25 sub-skills + 18 sub-agents).
