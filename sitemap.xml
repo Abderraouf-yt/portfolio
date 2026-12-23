@@ -21,6 +21,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abderraouf-yt.github.io/portfolio/guides/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abderraouf-yt.github.io/portfolio/guides/apparaitre-dans-les-ia/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abderraouf-yt.github.io/portfolio/guides/prix-visibilite-ia/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://abderraouf-yt.github.io/portfolio/llms.txt</loc>
     <priority>0.8</priority>
   </url>
