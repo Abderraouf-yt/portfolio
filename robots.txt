@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abderraouf-yt.github.io/portfolio/sitemap.xml
+Sitemap: https://abderraouf-yt.cv/sitemap.xml

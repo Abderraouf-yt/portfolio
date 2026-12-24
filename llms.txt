@@ -5,15 +5,15 @@
 Based in Bordj Menaïel, Algeria. Focused on Generative Engine Optimization (GEO), technical SEO, AI agent orchestration, Model Context Protocol (MCP) servers, and workflow automation systems.
 
 ## Core Pages
-- [Portfolio Home](https://abderraouf-yt.github.io/portfolio/)
-- [Resume (Web)](https://abderraouf-yt.github.io/portfolio/resume.html)
-- [Resume (ATS)](https://abderraouf-yt.github.io/portfolio/resume_ats.html)
-- [Resume (Visual)](https://abderraouf-yt.github.io/portfolio/resume_visual.html)
-- [CV (Français)](https://abderraouf-yt.github.io/portfolio/resume_fr.html)
+- [Portfolio Home](https://abderraouf-yt.cv/)
+- [Resume (Web)](https://abderraouf-yt.cv/resume.html)
+- [Resume (ATS)](https://abderraouf-yt.cv/resume_ats.html)
+- [Resume (Visual)](https://abderraouf-yt.cv/resume_visual.html)
+- [CV (Français)](https://abderraouf-yt.cv/resume_fr.html)
 
 ## Guides
-- [Comment apparaître dans ChatGPT et les réponses IA en Algérie ?](https://abderraouf-yt.github.io/portfolio/guides/apparaitre-dans-les-ia/)
-- [Combien coûte une optimisation de visibilité IA ?](https://abderraouf-yt.github.io/portfolio/guides/prix-visibilite-ia/)
+- [Comment apparaître dans ChatGPT et les réponses IA en Algérie ?](https://abderraouf-yt.cv/guides/apparaitre-dans-les-ia/)
+- [Combien coûte une optimisation de visibilité IA ?](https://abderraouf-yt.cv/guides/prix-visibilite-ia/)
 
 ## Featured Open-Source Projects
 - [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills): Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor.

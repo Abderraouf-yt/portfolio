@@ -2,7 +2,7 @@
 
 > AI Visibility Engineer & GEO-SEO Specialist
 
-[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-blue)](https://abderraouf-yt.github.io)
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-blue)](https://abderraouf-yt.cv)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5)](https://www.linkedin.com/in/abderraouf-yt)
 [![Credly](https://img.shields.io/badge/Credly-Credentials-orange)](https://www.credly.com/users/abderraouf-yacine-toumi.f0d575d3)
 
@@ -120,8 +120,8 @@ portfolio/
 
 ## 🔗 Live Links
 
-- **Portfolio**: https://abderraouf-yt.github.io/portfolio/
-- **Resume**: https://abderraouf-yt.github.io/portfolio/resume.html
+- **Portfolio**: https://abderraouf-yt.cv/
+- **Resume**: https://abderraouf-yt.cv/resume.html
 - **LinkedIn**: https://www.linkedin.com/in/abderraouf-yt
 - **GitHub**: https://github.com/Abderraouf-yt
 - **Credly**: https://www.credly.com/users/abderraouf-yacine-toumi.f0d575d3
