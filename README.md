@@ -128,7 +128,7 @@ portfolio/
 
 ## 📧 Contact
 
-- **Email**: contact@findiacs.work.gd
+- **Email**: contact@abderraouf-yt.cv
 - **LinkedIn**: [Abderraouf Yacine Toumi](https://www.linkedin.com/in/abderraouf-yt)
 
 ## 📄 License
